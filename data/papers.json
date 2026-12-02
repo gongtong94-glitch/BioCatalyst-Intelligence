@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "last_attempt": "2026-12-01T16:08:44Z",
-  "last_success": "2026-12-01T16:08:44Z",
+  "last_attempt": "2026-12-02T21:38:28Z",
+  "last_success": "2026-12-02T21:38:28Z",
   "source_status": "success",
   "success_sources": [
     "Crossref",
@@ -9,7 +9,7 @@
   ],
   "errors": [],
   "date_basis": "优选日期≠发表日期",
-  "curation_date": "2026-12-01",
+  "curation_date": "2026-12-02",
   "new_added_count": 0,
   "priority_recommendation_ids": [],
   "archive_path": "archive/2026-10-19/papers_full_backup.json",
@@ -646,7 +646,7 @@
       "oa_url": "",
       "oa_fulltext": {
         "status": "metadata_only_not_accessed",
-        "checked_at": "2026-11-18T01:31:03Z",
+        "checked_at": "2026-12-02T21:38:38Z",
         "url": "",
         "note": "No machine-readable open full text retrieved; paywalled sources never bypassed",
         "attempted": [
@@ -717,7 +717,7 @@
       "oa_url": "",
       "oa_fulltext": {
         "status": "metadata_only_not_accessed",
-        "checked_at": "2026-11-18T01:31:04Z",
+        "checked_at": "2026-12-02T21:38:39Z",
         "url": "",
         "note": "No machine-readable open full text retrieved; paywalled sources never bypassed",
         "attempted": [
@@ -790,7 +790,7 @@
       "oa_url": "",
       "oa_fulltext": {
         "status": "metadata_only_not_accessed",
-        "checked_at": "2026-11-18T01:31:05Z",
+        "checked_at": "2026-12-02T21:38:40Z",
         "url": "",
         "note": "No machine-readable open full text retrieved; paywalled sources never bypassed",
         "attempted": [
@@ -863,7 +863,7 @@
       "oa_url": "https://doi.org/10.1016/j.cej.2025.161494",
       "oa_fulltext": {
         "status": "metadata_only_not_accessed",
-        "checked_at": "2026-11-18T01:31:13Z",
+        "checked_at": "2026-12-02T21:38:55Z",
         "url": "https://doi.org/10.1016/j.cej.2025.161494",
         "note": "No machine-readable open full text retrieved; paywalled sources never bypassed",
         "attempted": [
@@ -936,7 +936,7 @@
       "oa_url": "",
       "oa_fulltext": {
         "status": "metadata_only_not_accessed",
-        "checked_at": "2026-11-18T01:31:14Z",
+        "checked_at": "2026-12-02T21:39:00Z",
         "url": "",
         "note": "No machine-readable open full text retrieved; paywalled sources never bypassed",
         "attempted": [
@@ -1008,7 +1008,7 @@
       "oa_url": "",
       "oa_fulltext": {
         "status": "metadata_only_not_accessed",
-        "checked_at": "2026-11-18T01:31:15Z",
+        "checked_at": "2026-12-02T21:39:05Z",
         "url": "",
         "note": "No machine-readable open full text retrieved; paywalled sources never bypassed",
         "attempted": [
@@ -1025,15 +1025,15 @@
     "source": "https://www.nature.com/articles/s41467-026-70996-x",
     "notice": "Reviewer read public full text, not supplementary tables; no extrapolated measurements"
   },
-  "fulltext_last_attempt": "2026-12-01T16:08:53Z",
+  "fulltext_last_attempt": "2026-12-02T21:39:05Z",
   "fulltext_batch_stats": {
     "xml_ok": 0,
     "pdf_ok": 0,
-    "metadata_only": 0,
+    "metadata_only": 6,
     "skipped_no_doi": 0,
-    "skipped_recent": 11,
+    "skipped_recent": 5,
     "errors": 0
   },
-  "query_window_start": "2026-10-17",
-  "hits_processed": 100
+  "query_window_start": "2026-10-18",
+  "hits_processed": 104
 }
