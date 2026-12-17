@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "last_attempt": "2026-12-16T11:46:07Z",
-  "last_success": "2026-12-16T11:46:07Z",
+  "last_attempt": "2026-12-17T05:55:39Z",
+  "last_success": "2026-12-17T05:55:39Z",
   "source_status": "success",
   "success_sources": [
     "Crossref",
@@ -9,7 +9,7 @@
   ],
   "errors": [],
   "date_basis": "优选日期≠发表日期",
-  "curation_date": "2026-12-16",
+  "curation_date": "2026-12-17",
   "new_added_count": 0,
   "priority_recommendation_ids": [],
   "archive_path": "archive/2026-10-19/papers_full_backup.json",
@@ -763,11 +763,11 @@
       "oa_url": "",
       "oa_fulltext": {
         "status": "metadata_only_not_accessed",
-        "checked_at": "2026-12-02T21:38:38Z",
+        "checked_at": "2026-12-17T05:55:57Z",
         "url": "",
         "note": "No machine-readable open full text retrieved; paywalled sources never bypassed",
         "attempted": [
-          "Europe PMC DOI lookup",
+          "Europe PMC lookup error: HTTP Error 503: ",
           "OpenAlex DOI lookup"
         ]
       }
@@ -834,11 +834,11 @@
       "oa_url": "",
       "oa_fulltext": {
         "status": "metadata_only_not_accessed",
-        "checked_at": "2026-12-02T21:38:39Z",
+        "checked_at": "2026-12-17T05:56:05Z",
         "url": "",
         "note": "No machine-readable open full text retrieved; paywalled sources never bypassed",
         "attempted": [
-          "Europe PMC DOI lookup",
+          "Europe PMC lookup error: HTTP Error 503: ",
           "OpenAlex DOI lookup"
         ]
       }
@@ -907,11 +907,11 @@
       "oa_url": "",
       "oa_fulltext": {
         "status": "metadata_only_not_accessed",
-        "checked_at": "2026-12-02T21:38:40Z",
+        "checked_at": "2026-12-17T05:56:13Z",
         "url": "",
         "note": "No machine-readable open full text retrieved; paywalled sources never bypassed",
         "attempted": [
-          "Europe PMC DOI lookup",
+          "Europe PMC lookup error: HTTP Error 503: ",
           "OpenAlex DOI lookup"
         ]
       }
@@ -980,11 +980,11 @@
       "oa_url": "https://doi.org/10.1016/j.cej.2025.161494",
       "oa_fulltext": {
         "status": "metadata_only_not_accessed",
-        "checked_at": "2026-12-02T21:38:55Z",
+        "checked_at": "2026-12-17T05:56:24Z",
         "url": "https://doi.org/10.1016/j.cej.2025.161494",
         "note": "No machine-readable open full text retrieved; paywalled sources never bypassed",
         "attempted": [
-          "Europe PMC DOI lookup",
+          "Europe PMC lookup error: HTTP Error 503: ",
           "OpenAlex DOI lookup"
         ]
       }
@@ -1053,11 +1053,11 @@
       "oa_url": "",
       "oa_fulltext": {
         "status": "metadata_only_not_accessed",
-        "checked_at": "2026-12-02T21:39:00Z",
+        "checked_at": "2026-12-17T05:56:33Z",
         "url": "",
         "note": "No machine-readable open full text retrieved; paywalled sources never bypassed",
         "attempted": [
-          "Europe PMC DOI lookup",
+          "Europe PMC lookup error: HTTP Error 503: ",
           "OpenAlex DOI lookup"
         ]
       }
@@ -1125,11 +1125,11 @@
       "oa_url": "",
       "oa_fulltext": {
         "status": "metadata_only_not_accessed",
-        "checked_at": "2026-12-02T21:39:05Z",
+        "checked_at": "2026-12-17T05:56:44Z",
         "url": "",
         "note": "No machine-readable open full text retrieved; paywalled sources never bypassed",
         "attempted": [
-          "Europe PMC DOI lookup",
+          "Europe PMC lookup error: HTTP Error 503: ",
           "OpenAlex DOI lookup"
         ]
       }
@@ -1142,15 +1142,15 @@
     "source": "https://www.nature.com/articles/s41467-026-70996-x",
     "notice": "Reviewer read public full text, not supplementary tables; no extrapolated measurements"
   },
-  "fulltext_last_attempt": "2026-12-16T11:46:15Z",
+  "fulltext_last_attempt": "2026-12-17T05:56:44Z",
   "fulltext_batch_stats": {
     "xml_ok": 0,
     "pdf_ok": 0,
-    "metadata_only": 0,
+    "metadata_only": 6,
     "skipped_no_doi": 0,
-    "skipped_recent": 13,
+    "skipped_recent": 7,
     "errors": 0
   },
-  "query_window_start": "2026-11-01",
-  "hits_processed": 110
+  "query_window_start": "2026-11-02",
+  "hits_processed": 108
 }
