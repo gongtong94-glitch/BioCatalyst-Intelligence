@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
-  "last_attempt": "2026-12-17T05:55:39Z",
-  "last_success": "2026-12-17T05:55:39Z",
+  "last_attempt": "2026-12-18T05:26:32Z",
+  "last_success": "2026-12-18T05:26:32Z",
   "source_status": "success",
   "success_sources": [
     "Crossref",
@@ -9,7 +9,7 @@
   ],
   "errors": [],
   "date_basis": "优选日期≠发表日期",
-  "curation_date": "2026-12-17",
+  "curation_date": "2026-12-18",
   "new_added_count": 0,
   "priority_recommendation_ids": [],
   "archive_path": "archive/2026-10-19/papers_full_backup.json",
@@ -1142,15 +1142,15 @@
     "source": "https://www.nature.com/articles/s41467-026-70996-x",
     "notice": "Reviewer read public full text, not supplementary tables; no extrapolated measurements"
   },
-  "fulltext_last_attempt": "2026-12-17T05:56:44Z",
+  "fulltext_last_attempt": "2026-12-18T05:26:40Z",
   "fulltext_batch_stats": {
     "xml_ok": 0,
     "pdf_ok": 0,
-    "metadata_only": 6,
+    "metadata_only": 0,
     "skipped_no_doi": 0,
-    "skipped_recent": 7,
+    "skipped_recent": 13,
     "errors": 0
   },
-  "query_window_start": "2026-11-02",
-  "hits_processed": 108
+  "query_window_start": "2026-11-03",
+  "hits_processed": 111
 }
